@@ -1,20 +1,23 @@
 [app]
-title = My Android App
-package.name = myandroidapp
-package.domain = org.waleedkhan
+title = Enterprise Audit Ledger
+package.name = enterpriseauditledger
+package.domain = org.waleedkhan.erp
 source.dir = .
-source.include_exts = py,png,jpg,kv,atlas,json
-version = 0.1
+source.include_exts = py,png,jpg,kv,atlas,json,db
+version = 1.0.0
 
-# Keep requirements minimal for reliable builds
 requirements = python3,kivy
-
 orientation = portrait
 fullscreen = 0
 
-# Modern Android SDK & architecture settings
-android.api = 35
+android.api = 34
 android.minapi = 24
-android.build_tools_version = 34.0.0
+android.ndk = 25b
+android.build_tools = 34.0.0
 android.archs = arm64-v8a
 android.accept_sdk_license = True
+android.allow_backup = True
+
+[buildozer]
+log_level = 2
+warn_on_root = 1
